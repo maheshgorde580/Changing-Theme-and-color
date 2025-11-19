@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Theme Switcher</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        transition: 0.3s;
+      }
+
+      nav {
+        display: flex;
+        gap: 10px;
+        padding: 15px;
+        background: #222;
+      }
+
+      nav button {
+        padding: 10px 16px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        border-radius: 6px;
+      }
+
+      #content {
+        padding: 25px;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .th1 {
+        background: #202e43;
+        color: #ffb366;
+      }
+
+      .th2 {
+        background: #ffffff;
+        color: #ff6600;
+      }
+
+      .th3 {
+        background: #15d2c9;
+        color: #1c0fd4;
+      }
+    </style>
+  </head>
+
+  <body id="body">
+    <nav>
+      <button onclick="setTheme('th1')">Theme 1</button>
+      <button onclick="setTheme('th2')">Theme 2</button>
+      <button onclick="setTheme('th3')">Theme 3</button>
+    </nav>
+
+    <div id="content">
+      Life in the modern world moves at a pace that often feels faster than our
+      ability to process it, and because of this constant rush, people
+      frequently forget to pause and reflect on the simple experiences that
+      shape their days, their relationships, and their long-term dreams. As
+      technology continues to advance, offering conveniences that previous
+      generations could never imagine, it also introduces distractions that pull
+      attention in countless directions, making it harder to stay fully present
+      in any particular moment. Yet, despite this overwhelming speed, there
+      remains a universal desire for connection, meaning, and a sense of purpose
+      that transcends the noise of everyday routines. People wake up each day
+      carrying hopes, worries, ambitions, and questions about what the future
+      will bring, and these internal thoughts blend with the external world
+      around them—work obligations, family responsibilities, social
+      expectations, and personal goals—creating a complex rhythm that defines
+      human experience. In many ways, life becomes a balancing act between what
+      we must do and what we truly want to do, between the demands placed upon
+      us and the quiet voice inside that guides our real passions. Even when
+      challenges arise, whether they come in the form of stress, unexpected
+      changes, or emotional struggles, human beings continue to adapt, learning
+      new ways to grow, survive, and find moments of joy. The beauty of life
+      lies in this continuous journey, where each day presents an opportunity to
+      start again, to learn something new, or to shift perspective in a way that
+      brings clarity and strength. As people navigate their surroundings, they
+      encounter countless stories—friends sharing victories, strangers facing
+      silent battles, families celebrating milestones, or communities coming
+      together for a common cause. These moments, whether small or monumental,
+      remind us that everyone is part of a larger, interconnected world where
+      empathy and understanding can transform even the most difficult days. With
+      every sunrise, individuals step into a world filled with possibilities,
+      where they shape their identities through choices, emotions,
+      conversations, and the relationships they build over time. They dream of
+      better careers, stronger relationships, improved health, financial
+      stability, or simply a peaceful and fulfilled existence. And although
+      dreams require effort, persistence, and sometimes patience, they also
+      bring motivation that fuels progress in everyday life. People often
+      underestimate the value of consistency, believing that only big
+      achievements matter, but in reality, small daily steps—waking up with
+      determination, completing tasks even when tired, learning new skills,
+      maintaining discipline, and nurturing relationships—create the foundation
+      of long-term success. Life rarely follows a perfectly predictable path,
+      and unexpected events may reshape plans, but adaptability becomes the key
+      that allows people to continue forward, even when the road is unfamiliar.
+      Moments of failure, though painful, teach valuable lessons about
+      resilience and strength; moments of success provide encouragement and
+      pride; and moments of rest restore energy and clarity.
+    </div>
+
+    <script>
+      function setTheme(cls) {
+        document.getElementById("body").className = cls;
+      }
+    </script>
+  </body>
+</html>
